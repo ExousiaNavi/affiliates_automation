@@ -1,0 +1,105 @@
+{
+  "cookies": [
+    {
+      "name": "JSESSIONID",
+      "value": "1F84DF73B9CF2A74D21C57509278C4C7",
+      "domain": "jeetbuzzpartners.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "route",
+      "value": "bkwweb04",
+      "domain": "jeetbuzzpartners.com",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "__cflb",
+      "value": "02DiuFXKsK1xk64PDi5DixGwvFvvLV6Z6D6V4cd6856MS",
+      "domain": "jeetbuzzpartners.com",
+      "path": "/",
+      "expires": 1754969774.143575,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.1.2089825107.1754886975",
+      "domain": ".jeetbuzzpartners.com",
+      "path": "/",
+      "expires": 1789446980.939106,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "intercom-id-kblf29tf",
+      "value": "47923e16-cff3-4549-84e3-dea0ccafcd71",
+      "domain": ".jeetbuzzpartners.com",
+      "path": "/",
+      "expires": 1778216978,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "intercom-session-kblf29tf",
+      "value": "",
+      "domain": ".jeetbuzzpartners.com",
+      "path": "/",
+      "expires": 1755491778,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "intercom-device-id-kblf29tf",
+      "value": "ce067369-154a-4095-9339-fc740f0b41af",
+      "domain": ".jeetbuzzpartners.com",
+      "path": "/",
+      "expires": 1778216978,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "load_balancer",
+      "value": "fd9c399a-eeeb-41c9-80a7-25e4e3751415",
+      "domain": "jeetbuzzpartners.com",
+      "path": "/",
+      "expires": 1786422980.417911,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_5BF8B9B1PJ",
+      "value": "GS2.1.s1754886975$o1$g1$t1754886980$j55$l0$h0",
+      "domain": ".jeetbuzzpartners.com",
+      "path": "/",
+      "expires": 1789446980.93889,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://jeetbuzzpartners.com",
+      "localStorage": [
+        {
+          "name": "intercom.intercom-state-kblf29tf",
+          "value": "{\"app\":{\"openConfig\":{\"layout\":\"default\",\"unifiedStyling\":true,\"openTo\":\"home\",\"spaces\":[{\"type\":\"home\",\"label\":\"Home\",\"navigationLabel\":\"Home\",\"badge\":null},{\"type\":\"messages\",\"label\":\"Messages\",\"navigationLabel\":\"Messages\",\"badge\":null},{\"type\":\"news\",\"label\":\"News\",\"navigationLabel\":\"News\",\"badge\":null},{\"type\":\"tasks\",\"label\":\"Tasks\",\"navigationLabel\":\"Tasks\",\"badge\":null}],\"userHasReceivedChecklists\":false,\"userHasLiveNewsfeed\":true,\"userHasTickets\":false},\"selfServeSuggestionsMatch\":false,\"name\":\"JeetBuzz Affiliates\",\"features\":{\"anonymousInboundMessages\":true,\"googleAnalytics\":false,\"hubspotInstalled\":false,\"inboundMessages\":true,\"marketoEnrichmentInstalled\":false,\"googleAnalytics4Integration\":true},\"helpCenterSiteUrl\":\"https://intercom.help/jeetbuzz\",\"inboundConversationsDisabled\":false,\"isDeveloperWorkspace\":false,\"customGoogleAnalyticsTrackerId\":null},\"launcher\":{\"isLauncherEnabled\":false},\"launcherDiscoveryMode\":{\"hasDiscoveredLauncher\":false},\"launcherSettings\":{\"alignment\":\"right\",\"color\":\"#000000\",\"colorDark\":\"#9c9c9c\",\"hasRequiredFeatures\":true,\"horizontalPadding\":25,\"instantBootEnabled\":false,\"launcherLogoUrl\":\"https://downloads.intercomcdn.com/i/o/332175/d9020b906b2fc29528a4bd3b/1a3dddb97183e9b1875548225e4955aa.png\",\"launcherLogoDarkUrl\":null,\"secondaryColor\":\"#000000\",\"secondaryColorDark\":\"#000000\",\"showLauncher\":false,\"themeMode\":\"light\",\"updatedAt\":1754820823,\"verticalPadding\":25,\"isLoading\":true},\"user\":{\"role\":\"visitor\",\"locale\":\"en\",\"hasConversations\":false},\"message\":{},\"conversations\":{\"byId\":{}},\"openOnBoot\":{\"type\":null,\"metadata\":{},\"lastOpenAtTimestamp\":1754886981070},\"operator\":{\"lastComposerEvent\":0},\"router\":{\"isInitialized\":false,\"navigationQueue\":[]}}"
+        }
+      ]
+    }
+  ]
+}
